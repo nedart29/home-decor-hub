@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home Décor Progress Hub</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 2rem; background:#fdfdfd; color:#222; }
+  h1, h2 { color:#222; }
+  .pill { display:inline-block; padding:0.2rem 0.7rem; border-radius:999px; font-size:0.8rem; margin-right:0.3rem; }
+  .pill-status { background:#e0f2ff; color:#0369a1; }
+  .pill-warning { background:#fff4e6; color:#9a3412; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0; }
+  th, td { border:1px solid #ddd; padding:0.6rem; text-align:left; }
+  th { background:#fafafa; font-weight:600; }
+  ul { margin-left:1rem; }
+  .section { margin-bottom:2.5rem; }
+  .checkbox { font-family:"SF Mono","Roboto Mono",monospace; }
+</style>
+</head>
+<body>
+<h1>Home Décor Master Plan Hub</h1>
+<p><em>Last updated: 2026-03-19 13:58 UTC</em></p>
+<div class="section">
+  <h2>Quick Status</h2>
+  <p><span class="pill pill-status">Access up</span><span class="pill pill-status">Headless research via curl/lynx</span><span class="pill pill-warning">HTML view WIP</span></p>
+  <ul>
+    <li><strong>Tooling:</strong> SSH key access working; lynx installed for headless browsing while GUI route is pending.</li>
+    <li><strong>Visual Hub:</strong> Markdown + this HTML snapshot; will add lightweight styling as data grows.</li>
+    <li><strong>Current Focus:</strong> Vet US-based décor suppliers (shipping SLAs, onboarding) + outline content flywheel.</li>
+  </ul>
+</div>
+<div class="section">
+  <h2>Token Log</h2>
+  <table>
+    <tr><th>Date (UTC)</th><th>Tokens Used</th><th>Notes</th></tr>
+    <tr><td>2026-03-18</td><td>~3.0k</td><td>Access troubleshooting; hub scaffold</td></tr>
+    <tr><td>2026-03-19</td><td>~1.1k</td><td>Supplier research + headless tooling</td></tr>
+  </table>
+</div>
+<div class="section">
+  <h2>Worklog</h2>
+  <h3>March 18</h3>
+  <p class="checkbox">[x] Reconnect via SSH key + create workspace scaffolding.<br>[ ] Stand up headless browsing workflow (Playwright/Chrome CLI).<br>[ ] Compile first pass supplier/shipping data.<br>[ ] Map content topics + automation ideas.</p>
+  <h3>March 19</h3>
+  <p class="checkbox">[x] Install CLI tooling (lynx/curl + PATH fixes).<br>[x] Pull data from 2 supplier roundups (NicheDropshipping & DoDropshipping).<br>[ ] Draft supplier shortlist with shipping SLAs + next actions.<br>[ ] Convert hub to HTML dashboard (this file) + link sections.</p>
+</div>
+<div class="section">
+  <h2>Supplier Snapshot (WIP)</h2>
+  <table>
+    <tr><th>Supplier</th><th>Location / Niche</th><th>Shipping / Fulfillment</th><th>Notes</th></tr>
+    <tr><td><strong>Aspire Home Accents</strong></td><td>US wholesaler (accent furniture, mirrors, lamps)</td><td>Free dropshipping, 3–5 day US shipping, no MOQ</td><td>Good for mid-ticket accent pieces + consistent packaging.</td></tr>
+    <tr><td><strong>Sagebrook Home</strong></td><td>LA HQ + 500k sq ft SC warehouse</td><td>Ships within 48 hours, 4k+ new SKUs yearly</td><td>Trend-forward catalog; needs trade account, tiered freight.</td></tr>
+    <tr><td><strong>Benzara Inc.</strong></td><td>Pico Rivera, CA (500k sq ft)</td><td>3–5 day processing, 5–10 day delivery</td><td>Trusted by major retailers, drop program available.</td></tr>
+    <tr><td><strong>HomeRoots</strong></td><td>New Jersey</td><td>2-day fulfillment from US warehouses</td><td>Transparent MSRP vs wholesale, BNPL terms.</td></tr>
+    <tr><td><strong>Nearly Natural</strong></td><td>US assembly of faux greenery</td><td>5–10 day ship, free returns, UV-safe options</td><td>Great for evergreen bundles (planter + stand).</td></tr>
+    <tr><td><strong>White Lotus Home</strong></td><td>New Brunswick, NJ (organic bedding)</td><td>Made-to-order; 7–10 day production, free US dropship</td><td>Higher AOV, eco story; highlight sustainability.</td></tr>
+    <tr><td><strong>DropCommerce Marketplace</strong></td><td>400+ NA brands</td><td>2–7 day US/CA shipping, branded invoicing</td><td>Useful for boutique eco/home accents; subscription required.</td></tr>
+    <tr><td><strong>GIGA-US</strong></td><td>14 US warehouses (furniture)</td><td>4–9 business day delivery, auto orders</td><td>Good for compact furniture; Shopify integration only.</td></tr>
+  </table>
+</div>
+<div class="section">
+  <h2>Research Backlog</h2>
+  <ul>
+    <li>Deep-dive 3 priority suppliers (due diligence on onboarding, costs, content assets).</li>
+    <li>Verify shipping SLAs + return policies by contacting reps / docs.</li>
+    <li>Trend scan: TikTok décor hits, Amazon Movers & Shakers, Faire bestsellers.</li>
+    <li>Content flywheel: Before/after series, lighting hacks, mood board shorts, desk-setup bundles.</li>
+  </ul>
+</div>
+<div class="section">
+  <h2>Notes / Decisions Needed</h2>
+  <ul>
+    <li>Confirm preferred supplier marketplaces (Faire, Spocket, Syncee, DropCommerce) so I can prioritize onboarding checklists.</li>
+    <li>Token budget per day/week? (Currently batching research + updates to stay lean.)</li>
+    <li>Optional: host hub in private GitHub repo or Notion for richer visuals once workflow is stable.</li>
+  </ul>
+</div>
+</body>
+</html>
