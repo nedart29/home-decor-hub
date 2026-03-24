@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home Décor Progress Hub</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 2rem; background:#fdfdfd; color:#1f2937; }
+  h1, h2 { color:#111827; }
+  .pill { display:inline-block; padding:0.2rem 0.7rem; border-radius:999px; font-size:0.8rem; margin-right:0.3rem; }
+  .pill-status { background:#dbeafe; color:#1d4ed8; }
+  .pill-warning { background:#fef3c7; color:#b45309; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:0.95rem; }
+  th, td { border:1px solid #e5e7eb; padding:0.6rem; text-align:left; }
+  th { background:#f9fafb; font-weight:600; }
+  ul { margin-left:1rem; }
+  .section { margin-bottom:2.5rem; }
+  .checkbox { font-family:"SF Mono","Roboto Mono",monospace; line-height:1.6; }
+</style>
+</head>
+<body>
+<h1>Home Décor Master Plan Hub</h1>
+<p><em>Last updated: 2026-03-21 13:50 UTC</em></p>
+<div class="section">
+  <h2>Quick Status</h2>
+  <p><span class="pill pill-status">Access up</span><span class="pill pill-status">Headless research via curl/lynx</span><span class="pill pill-warning">Supplier outreach next</span></p>
+  <ul>
+    <li><strong>Tooling:</strong> SSH key access working; lynx/curl flow in place while GUI/noVNC container is pending.</li>
+    <li><strong>Hub:</strong> Markdown + HTML snapshots versioned in <a href="https://github.com/nedart29/home-decor-hub">GitHub</a>; waiting on Pages URL.</li>
+    <li><strong>Focus:</strong> Finalize supplier shortlist + onboarding steps; map content flywheel pillars tied to current décor trends.</li>
+  </ul>
+</div>
+<div class="section">
+  <h2>Token Log</h2>
+  <table>
+    <tr><th>Date (UTC)</th><th>Tokens Used</th><th>Notes</th></tr>
+    <tr><td>2026-03-18</td><td>~3.0k</td><td>Access troubleshooting; hub scaffold</td></tr>
+    <tr><td>2026-03-19</td><td>~1.1k</td><td>Supplier research + headless tooling</td></tr>
+    <tr><td>2026-03-21</td><td>~0.8k</td><td>Supplier scorecards + trend outline</td></tr>
+  </table>
+</div>
+<div class="section">
+  <h2>Worklog</h2>
+  <h3>March 18</h3>
+  <p class="checkbox">[x] Reconnect via SSH key + create workspace scaffolding.<br>[ ] Stand up headless browsing workflow (Playwright/Chrome CLI).<br>[ ] Compile first pass supplier/shipping data.<br>[ ] Map content topics + automation ideas.</p>
+  <h3>March 19</h3>
+  <p class="checkbox">[x] Install CLI tooling (lynx/curl + PATH fixes).<br>[x] Pull data from supplier roundups (NicheDropshipping & DoDropshipping).<br>[ ] Draft supplier shortlist with shipping SLAs + next actions.<br>[ ] Convert hub to HTML dashboard (linked above).</p>
+  <h3>March 21</h3>
+  <p class="checkbox">[x] Draft supplier scorecard notes (requirements, fees, shipping).<br>[ ] Prepare onboarding packets for top two suppliers.<br>[ ] Flesh out content flywheel pillars + weekly cadence.</p>
+</div>
+<div class="section">
+  <h2>Supplier Snapshot (WIP)</h2>
+  <table>
+    <tr><th>Supplier</th><th>Location / Niche</th><th>Shipping / Fulfillment</th><th>Notes</th></tr>
+    <tr><td><strong>Aspire Home Accents</strong></td><td>US wholesaler (accent furniture, mirrors, lamps)</td><td>Free dropshipping, 3–5 day UPS, no MOQ</td><td>Needs resale cert + optional rep intro; strong imagery/packaging.</td></tr>
+    <tr><td><strong>Sagebrook Home</strong></td><td>LA HQ + 500k sq ft SC warehouse</td><td>Ships within 48h, freight tiers</td><td>Requires trade account; 4k+ new SKUs each year.</td></tr>
+    <tr><td><strong>Benzara Inc.</strong></td><td>Pico Rivera, CA</td><td>3–5d processing, 5–10d delivery</td><td>Dropship program trusted by Wayfair/Amazon; need EIN/reseller info.</td></tr>
+    <tr><td><strong>HomeRoots</strong></td><td>New Jersey</td><td>2-day fulfillment from US warehouses</td><td>Transparent MSRP vs wholesale; BNPL terms.</td></tr>
+    <tr><td><strong>Nearly Natural</strong></td><td>US assembly (artificial greenery)</td><td>5–10d ship, free returns</td><td>UV-safe, pet-friendly; bundle with decorative planters.</td></tr>
+    <tr><td><strong>White Lotus Home</strong></td><td>New Brunswick, NJ (organic bedding)</td><td>7–10d production, free US dropship</td><td>Premium eco angle; highlight handmade story.</td></tr>
+    <tr><td><strong>DropCommerce</strong></td><td>400+ NA brands</td><td>2–7d US/CA shipping</td><td>Subscription marketplace; branded invoicing.</td></tr>
+    <tr><td><strong>GIGA-US</strong></td><td>14 US warehouses (furniture)</td><td>4–9d delivery, auto orders</td><td>Needs Shopify backend to sync inventory.</td></tr>
+  </table>
+</div>
+<div class="section">
+  <h2>Supplier Scorecards (Draft)</h2>
+  <table>
+    <tr><th>Supplier</th><th>Onboarding</th><th>Fees / Terms</th><th>Shipping & Notes</th><th>Immediate Actions</th></tr>
+    <tr><td>Aspire Home Accents</td><td>Online form + resale cert; optional rep intro</td><td>No MOQ, free dropship</td><td>3–5 day UPS; good packaging</td><td>Prep resale cert & intro note</td></tr>
+    <tr><td>Sagebrook Home</td><td>Trade account (resale cert)</td><td>Tiered freight (orders under $2k pay more)</td><td>Ships within 48h from SC warehouse</td><td>List SKUs + freight thresholds</td></tr>
+    <tr><td>Benzara</td><td>Wholesale account + EIN</td><td>Standard wholesale, drop-friendly</td><td>3–5d processing / 5–10d ship</td><td>Build SKU shortlist</td></tr>
+    <tr><td>HomeRoots</td><td>Self-serve portal</td><td>Wholesale pricing + BNPL</td><td>2-day fulfillment from NJ</td><td>Map to future Shopify catalog</td></tr>
+    <tr><td>Nearly Natural</td><td>Wholesale/trade signup</td><td>Volume discounts</td><td>5–10d ship, free returns</td><td>Plan bundles (plant + planter)</td></tr>
+    <tr><td>White Lotus Home</td><td>Drop program application</td><td>Premium margin, made-to-order</td><td>7–10d production, free US shipping</td><td>Position eco storytelling</td></tr>
+    <tr><td>DropCommerce</td><td>Choose subscription tier</td><td>$19–$149/mo</td><td>2–7d US/CA shipping</td><td>Decide tier + vendor list</td></tr>
+    <tr><td>GIGA-US</td><td>Install Shopify app</td><td>Free</td><td>4–9d delivery, auto orders</td><td>Requires Shopify build</td></tr>
+  </table>
+</div>
+<div class="section">
+  <h2>Trend & Content Notes</h2>
+  <ul>
+    <li><strong>Winning product themes:</strong> peel-and-stick wallpaper/decals, artificial greenery bundles, textured rugs & throws, accent lighting, compact accent furniture.</li>
+    <li><strong>Content pillars (draft):</strong>
+      <ul>
+        <li>Before/after glow-ups (wallpaper + lighting).</li>
+        <li>“Under $150” bundle spotlights (plant + planter, lamp + art).</li>
+        <li>Mood-board shorts (Scandi, Japandi, Coastal).</li>
+        <li>Eco/handmade stories (White Lotus, Homespice, artisan rugs).</li>
+      </ul>
+    </li>
+    <li>Next steps: map 2-week cadence + assets per pillar once supplier choices are locked.</li>
+  </ul>
+</div>
+<div class="section">
+  <h2>Research Backlog</h2>
+  <ul>
+    <li>Contact top suppliers with onboarding packets (resale cert, intro deck).</li>
+    <li>Verify drop fees / case pack requirements & log in Airtable.</li>
+    <li>Trend scan: TikTok décor hits, Faire bestsellers, Amazon Movers & Shakers.</li>
+    <li>Design notion/Airtable base for supplier + SKU tracking.</li>
+  </ul>
+</div>
+</body>
+</html>
